@@ -1,0 +1,6 @@
+.todo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  animation: fadeIn 0.8s ease 0.6s backwards;
+}
